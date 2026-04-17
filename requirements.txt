@@ -1,0 +1,76 @@
+# Core Framework
+fastapi[all]
+uvicorn[standard]
+gunicorn
+
+# Database
+sqlalchemy
+psycopg2-binary
+alembic
+
+# Celery & Redis
+celery[redis]
+redis
+
+# Caching
+aioredis
+
+# Security
+python-jose[cryptography]
+passlib[bcrypt]
+python-multipart
+pydantic
+pydantic-settings
+
+# Rate Limiting
+slowapi
+
+# Circuit Breaker
+pybreaker
+
+# Monitoring
+prometheus-client
+psutil
+structlog
+
+# HTTP Client
+httpx
+
+# Scrapy (for your CI spider)
+scrapy
+scrapy-playwright
+playwright
+
+# Scientific
+numpy
+scipy
+beautifulsoup4
+lxml
+
+# Utilities
+ujson
+regex
+python-dateutil
+twisted
+
+# Error Tracking (optional)
+# sentry-sdk>=1.40.0
+
+# Testing
+pytest
+pytest-asyncio
+httpx
+
+scrapy
+scrapy-playwright        # only if you want JS rendering
+playwright               # run: playwright install
+beautifulsoup4
+regex
+numpy                    # optional, but your spider tries to import it
+
+# --- Data validation / settings ---
+pydantic
+python-dotenv
+
+# --- Logging / utilities (optional but useful) ---
+structlog

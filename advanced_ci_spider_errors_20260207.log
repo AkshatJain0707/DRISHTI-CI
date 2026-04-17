@@ -1,0 +1,36 @@
+2026-02-07 17:17:39,790 | [31mERROR[0m | advanced_ci_spider | Request failed: https://www.example-pharma.com
+C:\Users\ASUS\pharma-scraper-api\pharma_scraper\pharma_scraper\spiders\strategic_ci_spider.py:2617
+
+2026-02-07 17:17:39,791 | [31mERROR[0m | advanced_ci_spider | Error: DNS lookup failed: no results for hostname lookup: www.example-pharma.com.
+C:\Users\ASUS\pharma-scraper-api\pharma_scraper\pharma_scraper\spiders\strategic_ci_spider.py:2618
+
+2026-02-07 17:17:39,843 | [31mERROR[0m | advanced_ci_spider | Request failed: https://www.example-biotech.com
+C:\Users\ASUS\pharma-scraper-api\pharma_scraper\pharma_scraper\spiders\strategic_ci_spider.py:2617
+
+2026-02-07 17:17:39,853 | [31mERROR[0m | advanced_ci_spider | Error: DNS lookup failed: no results for hostname lookup: www.example-biotech.com.
+C:\Users\ASUS\pharma-scraper-api\pharma_scraper\pharma_scraper\spiders\strategic_ci_spider.py:2618
+
+2026-02-07 17:23:09,029 | [31mERROR[0m | advanced_ci_spider | Request failed: https://www.example-pharma.com
+C:\Users\ASUS\pharma-scraper-api\pharma_scraper\pharma_scraper\spiders\strategic_ci_spider.py:2617
+
+2026-02-07 17:23:09,030 | [31mERROR[0m | advanced_ci_spider | Error: DNS lookup failed: no results for hostname lookup: www.example-pharma.com.
+C:\Users\ASUS\pharma-scraper-api\pharma_scraper\pharma_scraper\spiders\strategic_ci_spider.py:2618
+
+2026-02-07 17:23:09,142 | [31mERROR[0m | advanced_ci_spider | Request failed: https://www.example-biotech.com
+C:\Users\ASUS\pharma-scraper-api\pharma_scraper\pharma_scraper\spiders\strategic_ci_spider.py:2617
+
+2026-02-07 17:23:09,143 | [31mERROR[0m | advanced_ci_spider | Error: DNS lookup failed: no results for hostname lookup: www.example-biotech.com.
+C:\Users\ASUS\pharma-scraper-api\pharma_scraper\pharma_scraper\spiders\strategic_ci_spider.py:2618
+
+2026-02-07 17:26:18,579 | [31mERROR[0m | advanced_ci_spider | Request failed: https://www.example-biotech.com
+C:\Users\ASUS\pharma-scraper-api\pharma_scraper\pharma_scraper\spiders\strategic_ci_spider.py:2617
+
+2026-02-07 17:26:18,581 | [31mERROR[0m | advanced_ci_spider | Error: DNS lookup failed: no results for hostname lookup: www.example-biotech.com.
+C:\Users\ASUS\pharma-scraper-api\pharma_scraper\pharma_scraper\spiders\strategic_ci_spider.py:2618
+
+2026-02-07 17:26:20,229 | [31mERROR[0m | advanced_ci_spider | Request failed: https://www.example-pharma.com
+C:\Users\ASUS\pharma-scraper-api\pharma_scraper\pharma_scraper\spiders\strategic_ci_spider.py:2617
+
+2026-02-07 17:26:20,230 | [31mERROR[0m | advanced_ci_spider | Error: DNS lookup failed: no results for hostname lookup: www.example-pharma.com.
+C:\Users\ASUS\pharma-scraper-api\pharma_scraper\pharma_scraper\spiders\strategic_ci_spider.py:2618
+

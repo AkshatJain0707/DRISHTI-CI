@@ -1,0 +1,17 @@
+{
+  "extraction_success_rate": {
+    "level2_signals": {
+      "successes": 3,
+      "attempts": 3
+    }
+  },
+  "signal_precision": {},
+  "false_positive_history": [],
+  "extraction_adjustments": {},
+  "adaptive_thresholds": {
+    "confidence_threshold": 0.65,
+    "signal_strength_threshold": 0.7,
+    "sentiment_sensitivity": 1.0
+  },
+  "saved_at": "2026-02-10T06:17:02.919354+00:00"
+}
