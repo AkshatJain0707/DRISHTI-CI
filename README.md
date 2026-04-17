@@ -1,8 +1,8 @@
-# Pharma Scraper API
+# DRISHTI CI API
 
 ## Overview
 
-The Pharma Scraper API is a web scraping project designed to collect and process pharmaceutical data from various sources. It utilizes the Scrapy framework for efficient and scalable web crawling, along with additional Python scripts for API management and client inspection.
+The DRISHTI CI API is a web scraping project designed to collect and process pharmaceutical data from various sources. It utilizes the Scrapy framework for efficient and scalable web crawling, along with additional Python scripts for API management and client inspection.
 
 This project aims to provide a robust solution for gathering pharmaceutical information, including competitive intelligence data, through automated web scraping techniques.
 
